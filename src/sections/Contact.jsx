@@ -52,10 +52,10 @@ const Contact = () => {
   }
 
   return (
-    <section id='contact' className='relative overflow-hidden bg-[#0f1418] px-4 py-20 sm:px-6 lg:px-8'>
+    <section id='contact' className='relative overflow-hidden bg-[#100d18] px-4 py-20 sm:px-6 lg:px-8'>
       <div className='mx-auto flex max-w-7xl flex-col gap-8 lg:flex-row lg:items-center lg:justify-between'>
         <div className='max-w-2xl'>
-          <div className='inline-flex rounded-full border border-orange-400/30 bg-orange-500/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.3em] text-orange-400'>
+          <div className='inline-flex rounded-full border border-violet-400/30 bg-violet-500/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.3em] text-violet-300'>
             Contact
           </div>
           <h2 className='mt-6 font-serif text-3xl text-slate-100 sm:text-4xl'>
@@ -68,7 +68,7 @@ const Contact = () => {
 
         <form
           onSubmit={handleSubmit}
-          className='w-full max-w-xl rounded-[2rem] border border-orange-400/30 bg-[#111820]/80 p-6 shadow-[0_0_45px_rgba(249,115,22,0.16)] backdrop-blur-xl sm:p-8'
+          className='w-full max-w-xl rounded-4xl border border-violet-400/30 bg-[#171322]/80 p-6 shadow-[0_0_45px_rgba(167,139,250,0.16)] backdrop-blur-xl sm:p-8'
         >
           <div className='grid gap-5'>
             <div>
@@ -80,7 +80,7 @@ const Contact = () => {
                 onChange={handleChange}
                 placeholder='Your name'
                 required
-                className='w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-slate-100 outline-none transition focus:border-orange-400/50 focus:ring-2 focus:ring-orange-400/20'
+                className='w-full rounded-xl border border-violet-400/10 bg-white/5 px-4 py-3 text-slate-100 outline-none transition focus:border-violet-400/50 focus:ring-2 focus:ring-violet-400/20'
               />
             </div>
 
@@ -93,7 +93,7 @@ const Contact = () => {
                 onChange={handleChange}
                 placeholder='your@email.com'
                 required
-                className='w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-slate-100 outline-none transition focus:border-orange-400/50 focus:ring-2 focus:ring-orange-400/20'
+                className='w-full rounded-xl border border-violet-400/10 bg-white/5 px-4 py-3 text-slate-100 outline-none transition focus:border-violet-400/50 focus:ring-2 focus:ring-violet-400/20'
               />
             </div>
 
@@ -106,7 +106,7 @@ const Contact = () => {
                 onChange={handleChange}
                 placeholder='Tell me about your idea or problem... 💬'
                 required
-                className='w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 text-slate-100 outline-none transition focus:border-orange-400/50 focus:ring-2 focus:ring-orange-400/20'
+                className='w-full rounded-xl border border-violet-400/10 bg-white/5 px-4 py-3 text-slate-100 outline-none transition focus:border-violet-400/50 focus:ring-2 focus:ring-violet-400/20'
               />
             </div>
 
@@ -119,7 +119,7 @@ const Contact = () => {
             <button
               type='submit'
               disabled={isSending}
-              className='rounded-full border border-orange-400/30 bg-orange-500/10 px-5 py-3 text-sm font-semibold text-orange-400 transition hover:bg-orange-400 hover:text-white disabled:cursor-not-allowed disabled:opacity-60'
+              className='rounded-full border border-violet-400/30 bg-violet-500/10 px-5 py-3 text-sm font-semibold text-violet-300 transition hover:bg-violet-500 hover:text-white disabled:cursor-not-allowed disabled:opacity-60'
             >
               {isSending ? 'Sending...' : 'Submit ✉️'}
             </button>
